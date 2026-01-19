@@ -1,0 +1,633 @@
+/* ==================== ОСНОВНЫЕ СТИЛИ ==================== */
+
+.pricelist {
+  margin: 0 0 90px 0;
+  color: #fff;
+}
+
+.pricelist__container {
+  max-width: 1350px;
+  display: flex;
+  justify-content: center;
+}
+
+.pricelist__wrapper {
+  width: 90%;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #55678b;
+  border-radius: 40px;
+}
+
+.pricelist__title {
+  margin: 0 0 50px 0;
+  font-size: 60px;
+}
+
+.pricelist__desc {
+  font-size: 40px;
+}
+
+/* ==================== СЕКЦИЯ ПРАЙСА ==================== */
+
+.priceconsultation {
+  margin: 0 0 90px 0;
+}
+
+.priceconsultation__container {
+  margin-bottom: 90px;
+  display: flex;
+  gap: 40px;
+  max-width: 1000px;
+}
+
+.priceconsultation__wrapper {
+  padding: 25px 0px 0px 25px;
+}
+
+.priceconsultation__desc {
+  margin: 0 0 30px 0;
+  color: #647087;
+  font-size: 16px;
+}
+
+.priceconsultation__title {
+  margin: 0 0 20px 0;
+  color: rgb(85, 103, 139);
+  font-size: 22px;
+}
+
+.priceconsultation__link {
+  margin: 20px 0 0 0;
+  padding: 15px 35px;
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 1.55;
+  font-weight: 600;
+  border-radius: 40px;
+  background: #55678b;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.priceconsultation__link:hover {
+  background: #394670;
+}
+
+.priceconsultation-images {
+  flex-shrink: 0;
+}
+
+.priceconsultation-image {
+  border-radius: 40px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ==================== ТАБЛИЦЫ ПРАЙСА ==================== */
+
+.priceconsultation__tablet {
+  margin: 0 auto;
+  max-width: 1000px !important;
+  padding: 30px 0;
+}
+
+.price-category {
+  margin-bottom: 40px;
+  background: #fafcff;
+  border-radius: 20px;
+  border: 1px solid #dee2e6;
+  overflow: hidden;
+}
+
+.price-category__title {
+  padding: 20px;
+  color: #394760;
+  font-size: 24px;
+  font-family: 'Mulish', Arial, sans-serif;
+  border-bottom: 2px solid #f0f0f0;
+  font-style: italic;
+  margin: 0;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Mulish', Arial, sans-serif;
+}
+
+.price-table__header {
+  color: #394760;
+  font-size: 20px;
+  background-color: #f8f9fa;
+  padding: 15px;
+  text-align: left;
+  border-bottom: 2px solid #dee2e6;
+  font-weight: 600;
+}
+
+.price-table__row {
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s;
+}
+
+.price-table__row:last-child {
+  border-bottom: none;
+}
+
+.price-table__row:hover {
+  background-color: #f9f9f9;
+}
+
+.price-table__cell {
+  padding: 15px;
+  vertical-align: top;
+  color: #394760;
+  font-size: 16px;
+}
+
+.price-table__service {
+  width: 60%;
+}
+
+.price-table__service strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #2c3e50;
+}
+
+.service-description {
+  margin-top: 8px;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.price-table__duration {
+  width: 20%;
+  text-align: center;
+  font-weight: 500;
+}
+
+.price-table__price {
+  width: 20%;
+  text-align: right;
+  font-weight: 700;
+  color: #2c3e50;
+  font-size: 18px;
+}
+
+.no-services {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  font-size: 16px;
+  background: #fafcff;
+  border-radius: 20px;
+  border: 1px solid #dee2e6;
+}
+
+/* ==================== АДАПТИВНОСТЬ ==================== */
+
+/* Планшеты (768px - 1024px) */
+@media (max-width: 1024px) {
+  .pricelist__wrapper {
+    height: 250px;
+    width: 95%;
+  }
+
+  .pricelist__title {
+    font-size: 50px;
+    margin-bottom: 30px;
+  }
+
+  .pricelist__desc {
+    font-size: 32px;
+  }
+
+  .priceconsultation__container {
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 20px;
+  }
+
+  .priceconsultation-images {
+    order: -1;
+  }
+
+  .priceconsultation-image {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .priceconsultation__tablet {
+    padding: 20px;
+  }
+
+  .price-category__title {
+    font-size: 22px;
+  }
+
+  .price-table__header {
+    font-size: 18px;
+  }
+}
+
+/* Мобильные телефоны (480px - 767px) */
+@media (max-width: 767px) {
+  .pricelist {
+    margin: 0 0 60px 0;
+  }
+
+  .pricelist__wrapper {
+    height: 200px;
+    width: 95%;
+    border-radius: 20px;
+  }
+
+  .pricelist__title {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+
+  .pricelist__desc {
+    font-size: 24px;
+  }
+
+  .priceconsultation {
+    margin: 0 0 60px 0;
+  }
+
+  .priceconsultation__container {
+    margin-bottom: 60px;
+    padding: 0 15px;
+  }
+
+  .priceconsultation__wrapper {
+    padding: 0;
+  }
+
+  .priceconsultation__desc {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  .priceconsultation__title {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .priceconsultation__link {
+    padding: 12px 25px;
+    font-size: 11px;
+  }
+
+  .price-category {
+    border-radius: 15px;
+    margin-bottom: 30px;
+  }
+
+  .price-category__title {
+    font-size: 20px;
+    padding: 15px;
+  }
+
+  .price-table__header {
+    font-size: 16px;
+    padding: 12px 10px;
+  }
+
+  .price-table__cell {
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+
+  .price-table__price {
+    font-size: 16px;
+  }
+
+  .service-description {
+    font-size: 13px;
+  }
+
+  .priceconsultation__tablet {
+    padding: 15px;
+  }
+}
+
+/* Маленькие телефоны (до 480px) */
+@media (max-width: 480px) {
+  .pricelist__wrapper {
+    height: 150px;
+  }
+
+  .pricelist__title {
+    font-size: 30px;
+    margin-bottom: 15px;
+  }
+
+  .pricelist__desc {
+    font-size: 18px;
+  }
+
+  .price-category__title {
+    font-size: 18px;
+    padding: 12px 15px;
+  }
+
+  .price-table__header {
+    font-size: 14px;
+    padding: 10px 8px;
+  }
+
+  .price-table__cell {
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+
+  .price-table__price {
+    font-size: 15px;
+  }
+
+  /* Преобразование таблицы в карточки на очень маленьких экранах */
+  .price-table {
+    display: block;
+  }
+
+  .price-table thead {
+    display: none;
+  }
+
+  .price-table tbody,
+  .price-table tr,
+  .price-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .price-table__row {
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 15px;
+    background: white;
+  }
+
+  .price-table__cell {
+    padding: 8px 0;
+    border: none;
+  }
+
+  .price-table__cell:before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #394760;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+  }
+
+  .price-table__service:before {
+    content: "Услуга:";
+  }
+
+  .price-table__duration:before {
+    content: "Длительность:";
+  }
+
+  .price-table__price:before {
+    content: "Стоимость:";
+  }
+
+  .service-description {
+    font-size: 12px;
+  }
+}
+
+/* Десктопы (большие экраны) */
+@media (min-width: 1200px) {
+  .priceconsultation__tablet {
+    max-width: 1100px !important;
+  }
+
+  .price-category {
+    margin-bottom: 50px;
+  }
+}
+
+/* Анимация появления */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.price-category {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Плавная прокрутка для якорных ссылок */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==================== СТИЛИ ДЛЯ БИОРЕВИТАЛИЗАЦИИ ==================== */
+
+.biorevitalization-category {
+  margin-bottom: 40px;
+  background: #fafcff;
+  border-radius: 20px;
+  border: 1px solid #dee2e6;
+  overflow: hidden;
+}
+
+.biorevitalization-category__title {
+  padding: 20px;
+  color: #394760;
+  font-size: 24px;
+  font-family: 'Mulish', Arial, sans-serif;
+  font-style: italic;
+  border-bottom: 2px solid #f0f0f0;
+  margin: 0;
+}
+
+.biorevitalization-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Mulish', Arial, sans-serif;
+}
+
+.biorevitalization-table__header {
+  color: #394760;
+  font-size: 20px;
+  font-family: 'Mulish', Arial, sans-serif;
+  background-color: #f8f9fa;
+  padding: 15px;
+  text-align: left;
+  border-bottom: 2px solid #dee2e6;
+  font-weight: 600;
+}
+
+.biorevitalization-table__row {
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s;
+}
+
+.biorevitalization-table__row:last-child {
+  border-bottom: none;
+}
+
+.biorevitalization-table__row:hover {
+  background-color: #f9f9f9;
+}
+
+.biorevitalization-table__cell {
+  padding: 15px;
+  vertical-align: top;
+  color: #394760;
+  font-size: 16px;
+  font-family: 'Mulish', Arial, sans-serif;
+}
+
+.biorevitalization-table__service {
+  width: 60%;
+}
+
+.biorevitalization-table__service strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #2c3e50;
+}
+
+.biorevitalization-table__volume {
+  width: 20%;
+  text-align: center;
+}
+
+.biorevitalization-table__code {
+  width: 10%;
+  text-align: center;
+  font-family: 'Courier New', monospace;
+}
+
+.biorevitalization-table__price {
+  width: 20%;
+  text-align: right;
+  font-weight: 700;
+  color: #2c3e50;
+  font-size: 18px;
+}
+
+/* ==================== АДАПТИВНОСТЬ ДЛЯ БИОРЕВИТАЛИЗАЦИИ ==================== */
+
+@media (max-width: 767px) {
+  .biorevitalization-category {
+    border-radius: 15px;
+    margin-bottom: 30px;
+  }
+
+  .biorevitalization-category__title {
+    font-size: 20px;
+    padding: 15px;
+  }
+
+  .biorevitalization-table__header {
+    font-size: 16px;
+    padding: 12px 10px;
+  }
+
+  .biorevitalization-table__cell {
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+
+  .biorevitalization-table__price {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .biorevitalization-category__title {
+    font-size: 18px;
+    padding: 12px 15px;
+  }
+
+  .biorevitalization-table__header {
+    font-size: 14px;
+    padding: 10px 8px;
+  }
+
+  .biorevitalization-table__cell {
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+
+  .biorevitalization-table__price {
+    font-size: 15px;
+  }
+
+  /* Преобразование таблицы в карточки */
+  .biorevitalization-table {
+    display: block;
+  }
+
+  .biorevitalization-table thead {
+    display: none;
+  }
+
+  .biorevitalization-table tbody,
+  .biorevitalization-table tr,
+  .biorevitalization-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .biorevitalization-table__row {
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 15px;
+    background: white;
+  }
+
+  .biorevitalization-table__cell {
+    padding: 8px 0;
+    border: none;
+  }
+
+  .biorevitalization-table__cell:before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #394760;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+  }
+
+  .biorevitalization-table__service:before {
+    content: "Процедура:";
+  }
+
+  .biorevitalization-table__volume:before,
+  .biorevitalization-table__duration:before {
+    content: "Длительность:";
+  }
+
+  .biorevitalization-table__price:before {
+    content: "Стоимость:";
+  }
+}

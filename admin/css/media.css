@@ -1,0 +1,201 @@
+@media (max-width: 1200px) {
+  .recent-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    order: 2;
+    border-right: none;
+    border-top: 1px solid var(--color-gray-light);
+  }
+
+  .sidebar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .sidebar-nav li {
+    margin: 5px;
+  }
+
+  .sidebar-nav a {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  .main-content {
+    order: 1;
+    padding: 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .services-table thead {
+    display: none;
+  }
+
+  .services-table tr {
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid var(--color-gray-light);
+    border-radius: 10px;
+    padding: 15px;
+  }
+
+  .services-table td {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .services-table td:last-child {
+    border-bottom: none;
+  }
+
+  .services-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: var(--color-primary-dark);
+    min-width: 120px;
+  }
+
+  .service-form {
+    padding: 20px;
+  }
+
+  .services-container {
+    padding: 20px;
+  }
+
+  .recent-card {
+    padding: 20px;
+  }
+
+  .admin-header {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .admin-header h1 {
+    font-size: 20px;
+  }
+
+  .admin-header .user-info {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .main-content {
+    padding: 15px;
+  }
+
+  .welcome-section {
+    padding: 20px;
+  }
+
+  .stat-card {
+    padding: 20px;
+  }
+
+  .stat-card .number {
+    font-size: 28px;
+  }
+
+  .stat-card i {
+    font-size: 28px;
+    padding: 12px;
+  }
+
+  .logout-btn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  .action-btn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  .appointment-status {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .services-table td {
+    padding: 8px 0;
+    font-size: 14px;
+  }
+
+  .services-table td::before {
+    min-width: 100px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 380px) {
+  .admin-header {
+    padding: 12px 15px;
+  }
+
+  .admin-header h1 {
+    font-size: 18px;
+  }
+
+  .sidebar-nav a {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .sidebar-nav i {
+    font-size: 16px;
+    margin-right: 8px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .stat-card .number {
+    font-size: 24px;
+  }
+
+  .recent-card h3 {
+    font-size: 16px;
+  }
+
+  .appointment-info .patient,
+  .review-info .patient {
+    font-size: 14px;
+  }
+
+  .quick-actions h3 {
+    font-size: 18px;
+  }
+}

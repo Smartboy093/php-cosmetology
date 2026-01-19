@@ -1,0 +1,15 @@
+<svg width="170" height="50" xmlns="http://www.w3.org/2000/svg">
+ <!-- Created with Method Draw - http://github.com/duopixel/Method-Draw/ -->
+ <g>
+  <title>background</title>
+  <rect fill="#55678b" id="canvas_background" height="52" width="172" y="-1" x="-1"/>
+  <g display="none" overflow="visible" y="0" x="0" height="100%" width="100%" id="canvasGrid">
+   <rect fill="url(#gridpattern)" stroke-width="0" y="0" x="0" height="100%" width="100%"/>
+  </g>
+ </g>
+ <g>
+  <title>Layer 1</title>
+  <text style="cursor: move;" font-weight="normal" font-style="italic" xml:space="preserve" text-anchor="start" font-family="Georgia, Times, 'Times New Roman', serif" font-size="24" id="svg_1" y="28.45313" x="7.5" stroke-width="0" stroke="#000" fill="#ffffff">LUmiereClinic</text>
+  <text style="cursor: move;" font-style="italic" font-weight="normal" stroke="#000" transform="matrix(1.0127719640731812,0,0,1,-4.590098036187555,0) " xml:space="preserve" text-anchor="start" font-family="Georgia, Times, 'Times New Roman', serif" font-size="14" id="svg_2" y="42.45313" x="12.92503" stroke-width="0" fill="#ffffff">верните коже сияние</text>
+ </g>
+</svg>
